@@ -20,3 +20,23 @@ Experienced in supporting logistics and supply chain activities within complex o
 
 Committed to continuous professional development, with ongoing study and practical application across Business Analysis, Business Development, Marketing, Data Science, Public Health, Cybersecurity, Intelligence, Operational Research, Product Management, Product Design and User Experience (UX).
 
+Current Areas of Interest
+Artificial Intelligence
+Cybersecurity
+Data Analytics
+Python Programming
+Machine Learning
+Linux
+Intelligence Analysis
+Emerging Technologies
+Current Projects
+🚧 Building a GitHub portfolio
+
+Planned repositories:
+
+Cybersecurity Notes
+Python Projects
+AI Prompt Engineering
+Scientific Data Analysis
+Linux Lab
+Research & Technical Writing
