@@ -1,42 +1,317 @@
-Accomplished multidisciplinary scientist, analyst, and quality leader with 27+ years of experience spanning pharmaceuticals, biotechnology, toxicology, medical devices, clinical research, and advanced manufacturing. Demonstrated expertise in global regulatory compliance across FDA, MHRA, EMA, and PMDA frameworks, with deep working knowledge of ISO 13485, ISO/IEC 17025, 21 CFR Part 820, and GAMP 5.
+# Yhoni Hilton Shomron
 
-Recognised for leading cross‑functional teams in R&D, Quality Assurance, Manufacturing, and Regulatory Affairs to deliver complex development, validation, and commercialisation programs under demanding timelines and stringent compliance expectations. Highly skilled in analytical method development, validation, product characterisation, and global technology transfer for complex drug products, biologics, and combination products.
+### Scientist | Computational Researcher | Python Developer | AI & Data Science Enthusiast
 
-Proven track record in optimising laboratory operations, implementing LIMS and digital quality systems, and driving operational excellence through Lean, Six Sigma, and risk‑based quality management. Adept at transforming quality culture, strengthening regulatory readiness, and enabling scalable, compliant growth across global organisations.
+**Scientific Computing • Artificial Intelligence • Computational Modelling • Engineering • Data Science**
 
-Scientific, technical and project leader across pharmaceuticals, medical devices, clinical diagnostics, manufacturing, and quality engineering.
+Welcome to my GitHub portfolio.
 
-Experience spans toxicology (inhalation and genetic), microbiology, environmental science, analytical chemistry, pharmaceutical sciences, food technology, polymer engineering, medical devices, molecular and clinical diagnostics, regulatory compliance, biotechnology and continuous improvement.
- 
-Clinical, pharmaceutical & manufacturing: preclinical and clinical development, API-to-drug product development, formulation optimisation, clinical trial manufacturing (GLP toxicology, FIH and Phase I-III), analytical development, QC, stability, CMC scale-up, and drug-device combination products.
+I am a multidisciplinary scientist with over 25 years of experience across scientific, laboratory, technical, and industrial environments.
 
-Strong knowledge of ISO management systems, internationally recognised standards, regulatory compliance frameworks, governance principles and operational excellence methodologies.
- 
-Global GxP & Regulatory Compliance: FDA (21 CFR 210/211, 820, Part 4, Part 11, Part 58 GLP), EU MDR/IVDR, ICH (Q/E/M/S), EudraLex GMP, ATMP, GAMP 5, IMDRF/UDI, IEC 62366, ISO 13485 (medical device QMS), ISO 14971 (risk management), ISO/IEC 17025:2017 (laboratory management systems), ISO 15189:2022 (medical laboratory quality & competence), REACH, OSHA, USP/EP/JP, GCP (Good Clinical Practice), MHRA, GDPR, HIPAA.
+My work combines scientific knowledge, computational methods, mathematical modelling, and artificial intelligence to investigate complex problems across multiple disciplines.
 
-Practical manufacturing expertise across process engineering, production troubleshooting, equipment qualification, and shop-floor operations — bridging hands-on manufacturing knowledge with scientific, quality, and regulatory rigor.
+I am particularly interested in developing computational research frameworks that connect scientific theory with practical experimentation.
 
-Experienced in supporting logistics and supply chain activities within complex operational environments.
+My GitHub portfolio currently comprises **23 projects**, including research prototypes, scientific simulations, analytical tools, and experimental software frameworks.
 
-Committed to continuous professional development, with ongoing study and practical application across Business Analysis, Business Development, Marketing, Data Science, Public Health, Cybersecurity, Intelligence, Operational Research, Product Management, Product Design and User Experience (UX).
+---
 
-Current Areas of Interest
-Artificial Intelligence
-Cybersecurity
-Data Analytics
-Python Programming
-Machine Learning
-Linux
-Intelligence Analysis
-Emerging Technologies
-Current Projects
-🚧 Building a GitHub portfolio
+## About Me
 
-Planned repositories:
+My professional background includes scientific laboratory operations, analytical chemistry, biotechnology, quality assurance, manufacturing processes, and technical leadership.
 
-Cybersecurity Notes
-Python Projects
-AI Prompt Engineering
-Scientific Data Analysis
-Linux Lab
-Research & Technical Writing
+I am expanding my expertise in:
+
+- Python programming
+- Artificial intelligence and machine learning
+- Computational science
+- Mathematical modelling
+- Data analysis and visualisation
+- Cybersecurity
+- Network science
+- Scientific software development
+- Simulation and systems modelling
+
+I approach computational projects from a scientific perspective, emphasising clear hypotheses, transparent assumptions, reproducible experiments, and critical evaluation.
+
+My objective is to develop interdisciplinary computational capabilities that support scientific investigation and technological innovation.
+
+---
+
+## Research Interests
+
+### Artificial Intelligence
+
+- Multi-agent AI architectures
+- Adaptive memory systems
+- Distributed intelligence
+- Machine learning
+- AI-assisted scientific research
+- Knowledge representation
+- Intelligent computational systems
+
+### Scientific Computing
+
+- Mathematical modelling
+- Numerical simulation
+- Statistical analysis
+- Computational chemistry
+- Biological modelling
+- Pharmacokinetic modelling
+- Experimental data analysis
+
+### Engineering and Manufacturing
+
+- Statistical process control
+- Manufacturing quality systems
+- Process optimisation
+- Reliability engineering
+- Risk assessment
+- Industrial data analysis
+
+### Cybersecurity and Network Science
+
+- Network monitoring
+- Security analytics
+- Computational risk modelling
+- Network topology
+- Complex adaptive systems
+
+---
+
+## Featured Research Projects
+
+### AICMA-PONG Research Framework
+
+**Adaptive Interdisciplinary Collective Memory Architecture**
+
+An experimental computational research project investigating reciprocal memory exchange, associative retrieval, adaptive connectivity, and distributed knowledge processing.
+
+The existing research includes controlled synthetic-memory experiments.
+
+The longer-term architecture explores the possibility of connecting specialised AI agents through circular communication and adaptive interdisciplinary relationships.
+
+**Research areas:**
+- Multi-agent systems
+- Adaptive memory
+- Network science
+- Information retrieval
+- Distributed computational intelligence
+
+[Explore AICMA-PONG](https://github.com/yhonishomron1-dotcom/AICMA-PONG-Research-Framework)
+
+---
+
+### HALD Research Framework
+
+An experimental computational framework for investigating synthetic-agent behaviour through structured simulation and statistical analysis.
+
+The project emphasises:
+
+- Controlled experiments
+- Registered research predictions
+- Statistical reporting
+- Reproducibility
+- Automated testing
+- Transparent research limitations
+
+HALD uses synthetic agents. Its results are not evidence about the behaviour or motivations of historical individuals.
+
+[Explore HALD](https://github.com/yhonishomron1-dotcom/HALD-Research-Framework)
+
+---
+
+## Additional Project Areas
+
+My wider portfolio includes computational projects and research demonstrators involving:
+
+| Research Area | Project Focus |
+|---------------|---------------|
+| Analytical Chemistry | Scientific measurement and data analysis |
+| Biotechnology | Biological and laboratory process modelling |
+| Pharmacokinetics | Population PK and PBPK modelling |
+| Manufacturing Quality | Statistical process control and quality analytics |
+| Chemical Safety | Chemical safety management demonstrators |
+| Cybersecurity | Network monitoring and security analysis |
+| Reliability Engineering | Obsolescence and technical risk assessment |
+| Organisational Science | Computational organisational-change simulations |
+| Data Science | Statistical analysis and visualisation |
+| Artificial Intelligence | Adaptive memory and multi-agent architectures |
+
+These projects represent different stages of research and software development.
+
+Not all are intended as production-ready or independently validated systems.
+
+---
+
+## Technical Skills
+
+### Programming and Scientific Computing
+
+- Python
+- NumPy
+- pandas
+- SciPy
+- Matplotlib
+- Statistical analysis
+- Numerical modelling
+- Simulation development
+- Data visualisation
+
+### Development Practices
+
+- Git and GitHub
+- Research documentation
+- Automated testing
+- Experimental design
+- Reproducible workflows
+- Data validation
+- Scientific reporting
+
+### Scientific and Engineering Knowledge
+
+- Analytical chemistry
+- Laboratory quality systems
+- Biotechnology
+- Manufacturing processes
+- Statistical process control
+- Risk assessment
+- Scientific methodology
+
+---
+
+## Research Philosophy
+
+I believe meaningful computational research requires more than producing working software.
+
+A scientifically useful project should clearly distinguish between:
+
+1. **Hypotheses:** What the research proposes to investigate.
+2. **Methods:** How the investigation is conducted.
+3. **Results:** What the experiments actually demonstrate.
+4. **Interpretation:** What conclusions the evidence supports.
+5. **Limitations:** What remains uncertain or unvalidated.
+6. **Future Research:** What additional investigation is required.
+
+I aim to apply these principles throughout my portfolio.
+
+### Scientific Integrity
+
+Experimental simulations should not be presented as validated real-world systems without appropriate evidence.
+
+Computational results should remain reproducible, transparent, and open to critical evaluation.
+
+---
+
+## Current Research Direction
+
+My current interests focus on the intersection of:
+
+**Artificial Intelligence + Adaptive Memory + Network Science + Computational Modelling**
+
+I am particularly interested in how independent computational systems exchange information, establish relationships, and develop more effective collective problem-solving capabilities.
+
+AICMA-PONG represents one direction of this research.
+
+I am also continuing to develop computational tools across scientific, engineering, and analytical disciplines.
+
+---
+
+## Professional Background
+
+My scientific and technical experience spans more than two decades.
+
+Areas of experience include:
+
+- Scientific laboratory environments
+- Analytical chemistry
+- Biotechnology
+- Quality assurance
+- Manufacturing operations
+- Technical problem-solving
+- Laboratory and team leadership
+- Scientific investigation
+
+I am interested in applying this multidisciplinary experience to computational research, AI, scientific software, and data-driven engineering.
+
+---
+
+## Professional Development
+
+Continuous learning is central to my professional development.
+
+My interests include ongoing study through educational programmes and technical training in:
+
+- Artificial intelligence
+- Data science
+- Cybersecurity
+- Programming
+- Scientific computing
+- Engineering
+- Organisational change
+- Research methodology
+
+I value combining formal scientific experience with emerging computational technologies.
+
+---
+
+## Portfolio Objectives
+
+Through this GitHub portfolio, I aim to:
+
+- Demonstrate practical Python and computational research skills.
+- Develop reproducible scientific software.
+- Investigate interdisciplinary research questions.
+- Improve experimental design and statistical evaluation.
+- Document research transparently.
+- Build a portfolio of scientific and engineering applications.
+- Explore opportunities for technical collaboration and professional development.
+
+---
+
+## GitHub Portfolio
+
+**23 Projects and Growing**
+
+My repositories document an evolving collection of scientific, computational, and engineering work.
+
+Some projects are exploratory prototypes.
+
+Others contain experimental implementations, statistical analysis, testing, and research documentation.
+
+Each project should be evaluated according to its documented scope and development status.
+
+[View All My Repositories](https://github.com/yhonishomron1-dotcom?tab=repositories)
+
+---
+
+## Collaboration and Research Interests
+
+I welcome opportunities to exchange ideas concerning:
+
+- Artificial intelligence research
+- Scientific computing
+- Computational modelling
+- Engineering applications
+- Data science
+- Adaptive memory architectures
+- Multi-agent systems
+- Interdisciplinary research
+
+I am particularly interested in research that combines scientific understanding with practical computational methods.
+
+---
+
+## Final Perspective
+
+> Scientific progress begins with questions, advances through experimentation, and gains credibility through reproducible evidence.
+
+My objective is to continue developing computational research projects that are technically meaningful, scientifically transparent, and open to further investigation.
+
+---
+
+**Yhoni Hilton Shomron**
+
+*Scientist | Computational Researcher | Independent Developer*
+
+**Scientific Computing • Artificial Intelligence • Data Science • Engineering**
